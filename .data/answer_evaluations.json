@@ -1,0 +1,81 @@
+{
+  "usr_verified_scholar_101": [
+    {
+      "id": "eval_1792822880452_pv8wc",
+      "uid": "usr_verified_scholar_101",
+      "classNum": 10,
+      "subjectId": "science",
+      "subjectName": "Science",
+      "chapterId": "c10-sci-ch1",
+      "chapterTitle": "Chemical Reactions and Equations",
+      "questionText": "What is a balanced chemical equation? Why should chemical equations be balanced?",
+      "maxMarks": 3,
+      "studentAnswerText": "A balanced chemical equation has an equal number of atoms of each element on both the reactant and product sides. Chemical equations must be balanced to satisfy the Law of Conservation of Mass, which states that mass can neither be created nor destroyed in a chemical reaction.",
+      "hasHandwrittenImage": false,
+      "estimatedScore": 3,
+      "scoreLabel": "Estimated AI Score — No marking rubric supplied (Not an official teacher-assigned or NCERT-verified score)",
+      "isEstimateWithoutRubric": true,
+      "keyPointsCovered": [
+        "Definition of a balanced chemical equation",
+        "Mention of equal atoms of each element on both sides",
+        "Reference to the Law of Conservation of Mass",
+        "Definition of the Law of Conservation of Mass"
+      ],
+      "missingPoints": [
+        "No additional missing points flagged."
+      ],
+      "mistakesIdentified": [
+        "No major factual or conceptual errors detected."
+      ],
+      "improvementSuggestions": [
+        "The answer is concise and accurate. You could further improve it by explicitly stating that the total mass of reactants must equal the total mass of products to demonstrate a complete understanding of the law."
+      ],
+      "sampleModelAnswer": "A balanced chemical equation is one in which the number of atoms of each element is equal on both the reactant and product sides. Chemical equations must be balanced to satisfy the Law of Conservation of Mass, which states that matter can neither be created nor destroyed during a chemical reaction. Therefore, the total mass of the elements in the reactants must equal the total mass of the elements in the products.",
+      "conciseRevisionTip": "Always remember: Matter is conserved. Whatever atoms go into a reaction must come out, just rearranged, which is why we balance equations to match coefficients.",
+      "evaluatorModel": "gemini-3.1-flash-lite (Live Gemini Exam Evaluator)",
+      "createdAt": "2026-10-24T06:21:20.452Z"
+    },
+    {
+      "id": "eval_1792822857871_1giez",
+      "uid": "usr_verified_scholar_101",
+      "classNum": 10,
+      "subjectId": "mathematics",
+      "subjectName": "Mathematics",
+      "chapterId": "c10-math-ch1",
+      "chapterTitle": "Real Numbers",
+      "questionText": "Explain the concept of 1.1 Fundamental Theorem of Arithmetic & Irrationality Proofs and state its principal applications or laws with examples.",
+      "maxMarks": 5,
+      "studentAnswerText": "Every composite number can be expressed (factorised) as a product of primes, and this factorisation is unique, apart from the order in which the prime factors occur. HCF = Product of the smallest power of each common prime factor. LCM = Product of the greatest power of each prime factor involved. Theorem: Let p be a prime number. If p divides a², then p divides a (where a is a positive integer). This theorem is the key step in proving √p is irrational. Step-by-Step Conceptual Mechanism & Structural Breakdown (1.1 Fundamental Theorem of Arithmetic & Irrationality Proofs): In the Class 10 NCERT curriculum (Mathematics — Textbook for Class X (NCERT Rationalised), Chapter 1: Real Numbers), a rigorous understanding of \"1.1 Fundamental Theorem of Arithmetic & Irrationality Proofs\" requires breaking the topic into sequential stages. First, identify the fundamental definitions and boundary conditions (Fundamental Theorem of Arithmetic). Second, trace how a change in one variable, condition, or historical/scientific factor produces a predictable effect on the system as a whole. Third, verify how this subtopic connects directly with earlier foundational ideas and prepares the ground for subsequent sections of Real Numbers. Real-World Applications, Practical Context & Everyday Examples: NCERT and CBSE competency-based assessments emphasize connecting classroom theory to real-life phenomena. The principles of \"1.1 Fundamental Theorem of Arithmetic & Irrationality Proofs\" are actively observed in daily life, laboratory investigations, environmental systems, engineering design, and analytical problem-solving. When analysing a real-world case study based on \"1.1 Fundamental Theorem of Arithmetic & Irrationality Proofs\", students should explicitly state which textbook law, rule, or classification criterion governs the observation (Two-Number HCF-LCM Relation (HCF(a, b) × LCM(a, b) = a × b)) and explain why alternative interpretations fail under the given conditions. Cause-and-Effect Relationships & Analytical Reasoning: A common reason students lose marks in Assertion-Reason (A-R) and case-based questions on \"1.1 Fundamental Theorem of Arithmetic & Irrationality Proofs\" is knowing *what* happens without being able to articulate *why* it happens. Every rule in \"1.1 Fundamental Theorem of Arithmetic & Irrationality Proofs\" rests on a clear cause-and-effect chain: the underlying structural property, mathematical identity, or historical/economic force acts as the primary cause, while the observed property, numerical outcome, or institutional result is the effect. Always verify whether the Reason statement directly explains the Assertion before choosing Option A in exams. CBSE Examination Strategy, Marking Scheme & Model Answer Format: When a 2-mark, 3-mark, or 5-mark question is asked from \"1.1 Fundamental Theorem of Arithmetic & Irrationality Proofs\", structure your response in three clear parts: (1) Precise NCERT Definition or Principle Statement using standard textbook terminology; (2) Step-by-Step Derivation, Flowchart, or Point-wise Explanation with labelled components (For any two positive integers a and b: HCF(a, b) × LCM(a, b) = a × b.; Note: HCF × LCM = Product does NOT hold directly for three numbers a, b, c.); and (3) A Concrete Worked Example, Balanced Equation, or Concluding Summary with proper SI units and sign conventions. Cross-checking your final step against the key takeaways below eliminates careless errors. Key points include: For any two positive integers a and b: HCF(a, b) × LCM(a, b) = a × b.. Note: HCF × LCM = Product does NOT hold directly for three numbers a, b, c.",
+      "hasHandwrittenImage": false,
+      "estimatedScore": 3.5,
+      "scoreLabel": "Estimated AI Score — No marking rubric supplied (Not an official teacher-assigned or NCERT-verified score)",
+      "isEstimateWithoutRubric": true,
+      "keyPointsCovered": [
+        "Definition of the Fundamental Theorem of Arithmetic (FTA) regarding prime factorization and uniqueness.",
+        "Mathematical definitions of HCF and LCM using powers of prime factors.",
+        "Statement of the theorem: 'If p divides a^2, then p divides a', which is foundational for irrationality proofs.",
+        "The identity HCF(a, b) × LCM(a, b) = a × b for two positive integers."
+      ],
+      "missingPoints": [
+        "A concrete numerical example showing prime factorization (e.g., 120 = 2^3 × 3 × 5).",
+        "A brief summary of the 'Proof by Contradiction' methodology used for irrationality.",
+        "A practical application example of the HCF-LCM formula (e.g., if HCF is 4 and product is 48, find LCM).",
+        "Explanation of why uniqueness in FTA is critical for higher mathematics."
+      ],
+      "mistakesIdentified": [
+        "Large portions of the answer are 'filler' text describing how to study NCERT or CBSE strategy rather than answering the mathematical prompt.",
+        "The student failed to provide an actual 'example' as specifically requested in the prompt, despite mentioning the rules.",
+        "Did not actually explain the 'Irrationality Proof' process, only mentioned the lemma used within it."
+      ],
+      "improvementSuggestions": [
+        "Remove meta-commentary about 'structural breakdowns' and 'CBSE examination strategy' as they do not earn marks in a math exam.",
+        "Directly apply the stated formulas to a pair of numbers (e.g., 6 and 20) to demonstrate understanding.",
+        "Briefly outline the logical flow of proving √2 is irrational: Assumption of rationality -> p/q form -> using the p|a^2 lemma -> showing common factors -> contradiction."
+      ],
+      "sampleModelAnswer": "The Fundamental Theorem of Arithmetic states that every composite number can be expressed as a product of primes, and this factorization is unique except for the order. Example: 36 = 2^2 × 3^2. This theorem helps in finding HCF (product of smallest powers of common factors) and LCM (product of greatest powers of all factors). A key application is the formula: HCF(a, b) × LCM(a, b) = a × b. For example, if a=6 and b=20, HCF=2 and LCM=60; 2 × 60 = 120, which is 6 × 20. For Irrationality Proofs, we use the theorem: 'If p is prime and p divides a^2, then p divides a.' To prove √2 is irrational, we assume √2 = r/s (rational). By squaring and using the aforementioned theorem, we prove r and s have 2 as a common factor, contradicting that r/s was in simplest form. Thus, √2 must be irrational.",
+      "conciseRevisionTip": "Focus on the 'Method of Contradiction' for irrationality proofs and remember that the HCF × LCM = a × b rule is only valid for two numbers, never three.",
+      "evaluatorModel": "gemini-3-flash-preview (Live Gemini Exam Evaluator)",
+      "createdAt": "2026-10-24T06:20:57.871Z"
+    }
+  ]
+}

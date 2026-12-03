@@ -1,0 +1,65 @@
+[
+  {
+    "account": {
+      "id": "5DkxM2aNQub8ayJ5Obl1nts2In32",
+      "email": "luckytripathi319@gmail.com",
+      "fullName": "Lucky Tripathi",
+      "role": "admin",
+      "preferredClass": 10,
+      "emailVerified": true,
+      "createdAt": "2026-10-23T09:31:31.000Z",
+      "lastActiveAt": "2026-11-05T13:04:05.000Z",
+      "authProvider": "Google",
+      "plan": "free",
+      "subscriptionStatus": "inactive",
+      "subscriptionStartAt": "2026-10-28T12:34:11.904Z",
+      "subscriptionEndAt": "2026-11-27T12:34:11.904Z",
+      "subscriptionProvider": "admin_grant",
+      "subscriptionReference": "admin_grant_5DkxM2aNQub8ayJ5Obl1nts2In32_1793190851904",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocKNams46XGKW8SxaYW-IivAQJTJVmaSgu8DtuBHTqPK_oHf0Q=s96-c",
+      "subscriptionPlan": "free",
+      "preferredStream": "Middle & Secondary (Classes 6-10)"
+    }
+  },
+  {
+    "account": {
+      "id": "aUkGqd4vpBfyiBhAMiOZPnTr0at1",
+      "email": "sfsafs@gmail.com",
+      "fullName": "sfsafs",
+      "role": "user",
+      "preferredClass": 10,
+      "emailVerified": false,
+      "createdAt": "2026-10-27T14:06:07.000Z",
+      "lastActiveAt": "2026-10-27T14:06:07.000Z",
+      "authProvider": "Email/Password",
+      "plan": "free",
+      "subscriptionStatus": "inactive",
+      "subscriptionStartAt": null,
+      "subscriptionEndAt": null,
+      "subscriptionProvider": null,
+      "subscriptionReference": null,
+      "preferredStream": "Middle & Secondary (Classes 6-10)",
+      "subscriptionPlan": "free"
+    }
+  },
+  {
+    "account": {
+      "id": "1k4zU24dQ5hNMoW3gE7c8i6E93q1",
+      "email": "tripathilucky401@gmail.com",
+      "fullName": "tripathilucky401",
+      "role": "user",
+      "preferredClass": 10,
+      "emailVerified": true,
+      "createdAt": "2026-10-27T14:50:08.600Z",
+      "lastActiveAt": "2026-10-27T14:50:08.600Z",
+      "authProvider": "Server Session",
+      "plan": "free",
+      "subscriptionPlan": "free",
+      "subscriptionStatus": "inactive",
+      "subscriptionStartAt": null,
+      "subscriptionEndAt": null,
+      "subscriptionProvider": null,
+      "subscriptionReference": null
+    }
+  }
+]

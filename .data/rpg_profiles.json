@@ -1,0 +1,216 @@
+{
+  "usr_verified_scholar_101": {
+    "uid": "usr_verified_scholar_101",
+    "totalXp": 315,
+    "level": 3,
+    "rankTitle": "Chapter Explorer",
+    "currentLevelXp": 65,
+    "nextLevelXpRequired": 200,
+    "currentStreakDays": 1,
+    "longestStreakDays": 1,
+    "lastActiveDateKey": "2026-10-24",
+    "activeDateKeys": [
+      "2026-10-24"
+    ],
+    "dailyMissionsDateKey": "2026-10-24",
+    "dailyMissions": [
+      {
+        "id": "daily_chapter_or_topic:2026-10-24",
+        "title": "Concept Reader: Read 2 Topics or Finish 1 Chapter",
+        "description": "Mark at least 2 topic sections as read or complete 1 chapter in Notes.",
+        "targetCount": 2,
+        "currentCount": 2,
+        "xpReward": 35,
+        "completed": true,
+        "actionRoute": "notes",
+        "completedAt": "2026-10-24T06:17:50.212Z"
+      },
+      {
+        "id": "daily_quiz_questions:2026-10-24",
+        "title": "Active Recall: Complete 1 Practice Quiz",
+        "description": "Complete a chapter quiz with at least 3 questions to test your understanding.",
+        "targetCount": 1,
+        "currentCount": 0,
+        "xpReward": 40,
+        "completed": false,
+        "actionRoute": "quizzes"
+      },
+      {
+        "id": "daily_revision_or_paper:2026-10-24",
+        "title": "Exam Practice: Paper, Answer Evaluation, or Flashcards",
+        "description": "Attempt a custom question paper, evaluate a written answer, or review 5+ flashcards.",
+        "targetCount": 1,
+        "currentCount": 1,
+        "xpReward": 45,
+        "completed": true,
+        "actionRoute": "papers",
+        "completedAt": "2026-10-24T06:20:24.734Z"
+      },
+      {
+        "id": "daily_study_goal:2026-10-24",
+        "title": "Consistent Planner: Complete 1 Study Task",
+        "description": "Finish a scheduled study task from your Study Planner.",
+        "targetCount": 1,
+        "currentCount": 0,
+        "xpReward": 30,
+        "completed": false,
+        "actionRoute": "planner"
+      }
+    ],
+    "badges": [
+      {
+        "id": "badge_first_chapter",
+        "title": "First Chapter Mastered",
+        "description": "Complete your first NCERT/CBSE chapter.",
+        "iconName": "BookOpen",
+        "category": "Mastery",
+        "progressTarget": 1,
+        "progressCurrent": 1,
+        "unlocked": true,
+        "unlockedAt": "2026-10-24T06:17:50.212Z"
+      },
+      {
+        "id": "badge_five_chapters",
+        "title": "Syllabus Builder",
+        "description": "Complete 5 chapters across your subjects.",
+        "iconName": "Layers",
+        "category": "Mastery",
+        "progressTarget": 5,
+        "progressCurrent": 2,
+        "unlocked": false
+      },
+      {
+        "id": "badge_first_quiz",
+        "title": "Quiz Challenger",
+        "description": "Complete your first chapter practice quiz.",
+        "iconName": "HelpCircle",
+        "category": "Quiz",
+        "progressTarget": 1,
+        "progressCurrent": 0,
+        "unlocked": false
+      },
+      {
+        "id": "badge_quiz_sharpshooter",
+        "title": "Accuracy Sharpshooter",
+        "description": "Score 80% or higher on 3 practice quizzes.",
+        "iconName": "Target",
+        "category": "Quiz",
+        "progressTarget": 3,
+        "progressCurrent": 0,
+        "unlocked": false
+      },
+      {
+        "id": "badge_exam_architect",
+        "title": "Exam Paper Finisher",
+        "description": "Complete and submit a custom Question Paper attempt.",
+        "iconName": "FileCheck",
+        "category": "Exam",
+        "progressTarget": 1,
+        "progressCurrent": 1,
+        "unlocked": true,
+        "unlockedAt": "2026-10-24T06:20:24.734Z"
+      },
+      {
+        "id": "badge_answer_scholar",
+        "title": "Descriptive Writer",
+        "description": "Evaluate 2 exam answers using the AI Answer Evaluator.",
+        "iconName": "PenTool",
+        "category": "Exam",
+        "progressTarget": 2,
+        "progressCurrent": 2,
+        "unlocked": true,
+        "unlockedAt": "2026-10-24T06:21:20.453Z"
+      },
+      {
+        "id": "badge_streak_3",
+        "title": "3-Day Study Streak",
+        "description": "Study consistently for 3 consecutive days.",
+        "iconName": "Flame",
+        "category": "Streak",
+        "progressTarget": 3,
+        "progressCurrent": 1,
+        "unlocked": false
+      },
+      {
+        "id": "badge_streak_7",
+        "title": "7-Day Discipline Shield",
+        "description": "Maintain a 7-day study streak.",
+        "iconName": "Award",
+        "category": "Consistency",
+        "progressTarget": 7,
+        "progressCurrent": 1,
+        "unlocked": false
+      }
+    ],
+    "xpHistory": [
+      {
+        "id": "xp_1792822880453_re3k",
+        "eventType": "answer_evaluated",
+        "referenceId": "eval_1792822880452_pv8wc",
+        "xpAwarded": 30,
+        "description": "Evaluated exam answer: Science (3M Question)",
+        "timestamp": "2026-10-24T06:21:20.453Z"
+      },
+      {
+        "id": "xp_1792822857872_4vcf",
+        "eventType": "answer_evaluated",
+        "referenceId": "eval_1792822857871_1giez",
+        "xpAwarded": 30,
+        "description": "Evaluated exam answer: Mathematics (5M Question)",
+        "timestamp": "2026-10-24T06:20:57.872Z"
+      },
+      {
+        "id": "xp_1792822826283_xm9r",
+        "eventType": "topic_read",
+        "referenceId": "offline_c10-math-ch1",
+        "xpAwarded": 15,
+        "description": "Studied topic: offline_c10-math-ch1",
+        "timestamp": "2026-10-24T06:20:26.283Z"
+      },
+      {
+        "id": "xp_1792822824734_ylw8",
+        "eventType": "question_paper_completed",
+        "referenceId": "qp_att_1792822824699_znxe",
+        "xpAwarded": 105,
+        "description": "Submitted Question Paper (0% score): qp_att_1792822824699_znxe (+45 XP Daily Mission Bonus)",
+        "timestamp": "2026-10-24T06:20:24.734Z"
+      },
+      {
+        "id": "xp_1792822822798_ar3o",
+        "eventType": "chapter_completed",
+        "referenceId": "c10-sci-ch3",
+        "xpAwarded": 50,
+        "description": "Completed chapter: Metals and Non-metals",
+        "timestamp": "2026-10-24T06:20:22.797Z"
+      },
+      {
+        "id": "xp_1792822670213_q2c5",
+        "eventType": "chapter_completed",
+        "referenceId": "c10-sci-ch2",
+        "xpAwarded": 85,
+        "description": "Completed chapter: Acids, Bases and Salts (+35 XP Daily Mission Bonus)",
+        "timestamp": "2026-10-24T06:17:50.212Z"
+      }
+    ],
+    "awardedEventKeys": [
+      "answer_evaluated:eval_1792822880452_pv8wc",
+      "answer_evaluated:eval_1792822857871_1giez",
+      "topic_read:offline_c10-math-ch1",
+      "question_paper_completed:qp_att_1792822824699_znxe",
+      "chapter_completed:c10-sci-ch3",
+      "chapter_completed:c10-sci-ch2"
+    ],
+    "stats": {
+      "chaptersCompleted": 2,
+      "topicsRead": 1,
+      "quizzesCompleted": 0,
+      "totalQuizQuestionsAnswered": 0,
+      "highAccuracyQuizzes": 0,
+      "questionPapersCompleted": 1,
+      "studyTasksCompleted": 0,
+      "flashcardsReviewed": 0,
+      "answersEvaluated": 2
+    },
+    "updatedAt": "2026-10-24T06:21:20.453Z"
+  }
+}

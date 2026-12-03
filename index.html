@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f766e" />
+    <title>SmartStudy Hub — Free CBSE &amp; NCERT Study Platform (Classes 6–12)</title>
+    <meta name="description" content="Free mobile-first CBSE and NCERT educational platform for Classes 6 to 12. Access chapter-wise notes, 2026-27 updated Class 9 syllabus, Ganita Prakash, practice quizzes, flashcards, and study planner." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://smartstudyhub.ai.studio/" />
+    <meta property="og:title" content="SmartStudy Hub — Free CBSE &amp; NCERT Study Platform (Classes 6–12)" />
+    <meta property="og:description" content="Free mobile-first CBSE and NCERT educational platform for Classes 6 to 12 with chapter-wise notes, quizzes, flashcards, study planner, and educational tools." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="SmartStudy" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Google AdSense Verification Code (Publisher: ca-pub-2767233334595775) -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2767233334595775" crossorigin="anonymous"></script>
+
+    <!-- Critical inline CSS reset so layout renders immediately without dark loading blockers -->
+    <style>
+      *, *::before, *::after {
+        box-sizing: border-box;
+      }
+      html, body, #root {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        max-width: 100vw !important;
+        min-height: 100vh;
+        min-height: 100dvh;
+        overflow-x: hidden;
+        background-color: #f8fafc;
+        color: #0f172a;
+      }
+      html.dark body, html.dark body.ssh-mounted {
+        background-color: #020617;
+        color: #f8fafc;
+      }
+    </style>
+
+    <!-- Fail-safe script & service-worker cleanup so stale caches never block app loading -->
+    <script>
+      (function() {
+        window.__sshAppMounted = false;
+        try {
+          if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.getRegistrations().then(function(regs) {
+              for (var i = 0; i < regs.length; i++) {
+                regs[i].unregister();
+              }
+            }).catch(function() {});
+          }
+          if ('caches' in window) {
+            caches.keys().then(function(keys) {
+              for (var j = 0; j < keys.length; j++) {
+                if (keys[j].indexOf('workbox') !== -1 || keys[j].indexOf('precache') !== -1) {
+                  caches.delete(keys[j]);
+                }
+              }
+            }).catch(function() {});
+          }
+        } catch (err) {}
+
+        window.__sshResetAndReload = function() {
+          try {
+            if ('serviceWorker' in navigator) {
+              navigator.serviceWorker.getRegistrations().then(function(regs) {
+                for (var i = 0; i < regs.length; i++) regs[i].unregister();
+              });
+            }
+            if ('caches' in window) {
+              caches.keys().then(function(keys) {
+                for (var j = 0; j < keys.length; j++) caches.delete(keys[j]);
+              });
+            }
+          } catch (err) {}
+          setTimeout(function() {
+            window.location.reload();
+          }, 150);
+        };
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-teal-600 selection:text-white">
+    <div id="root">
+      <!-- SSR_ROOT_START -->
+      <div id="ssh-ssr-shell" style="min-height: 100vh; background-color: #f8fafc; color: #0f172a; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6;">
+        <header style="background: #ffffff; border-bottom: 1px solid #e2e8f0; padding: 12px 16px;">
+          <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+            <a href="/" style="font-size: 18px; font-weight: 800; color: #4f46e5; text-decoration: none;">SmartStudy Hub <span style="font-size: 12px; font-weight: 600; color: #64748b;">· CBSE &amp; NCERT Classes 6–12</span></a>
+            <nav aria-label="Primary Public Navigation" style="display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; font-weight: 600;">
+              <a href="/" style="color: #0f172a; text-decoration: none;">Home</a>
+              <a href="/?route=notes" style="color: #0f172a; text-decoration: none;">Curriculum Notes</a>
+              <a href="/?route=tools" style="color: #0f172a; text-decoration: none;">Calculators</a>
+              <a href="/?route=about" style="color: #0f172a; text-decoration: none;">About</a>
+              <a href="/?route=sources" style="color: #0f172a; text-decoration: none;">Sources</a>
+              <a href="/?route=privacy" style="color: #0f172a; text-decoration: none;">Privacy</a>
+            </nav>
+          </div>
+        </header>
+        <main style="max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px 16px;">
+          <section style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px; margin-bottom: 24px;">
+            <h1 style="margin: 0 0 12px 0; font-size: 28px; line-height: 1.25; color: #0f172a;">SmartStudy Hub — Free CBSE &amp; NCERT Study Notes &amp; Practice (Classes 6–12)</h1>
+            <p style="margin: 0 0 16px 0; font-size: 15px; color: #334155;">
+              Independent NCERT-aligned study guides, definitions, formulas, solved examples, academic calculators, and board preparation modules for Classes 6–12—free and open without login.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+              <a href="/?class=6&amp;route=notes" style="padding: 8px 14px; border-radius: 10px; background: #f1f5f9; color: #1e293b; font-size: 13px; font-weight: 700; text-decoration: none;">Class 6 Notes</a>
+              <a href="/?class=7&amp;route=notes" style="padding: 8px 14px; border-radius: 10px; background: #f1f5f9; color: #1e293b; font-size: 13px; font-weight: 700; text-decoration: none;">Class 7 Notes</a>
+              <a href="/?class=8&amp;route=notes" style="padding: 8px 14px; border-radius: 10px; background: #f1f5f9; color: #1e293b; font-size: 13px; font-weight: 700; text-decoration: none;">Class 8 Notes</a>
+              <a href="/?class=9&amp;route=notes" style="padding: 8px 14px; border-radius: 10px; background: #f1f5f9; color: #1e293b; font-size: 13px; font-weight: 700; text-decoration: none;">Class 9 Notes</a>
+              <a href="/?class=10&amp;route=notes" style="padding: 8px 14px; border-radius: 10px; background: #4f46e5; color: #ffffff; font-size: 13px; font-weight: 700; text-decoration: none;">Class 10 Notes</a>
+              <a href="/?class=11&amp;route=notes" style="padding: 8px 14px; border-radius: 10px; background: #f1f5f9; color: #1e293b; font-size: 13px; font-weight: 700; text-decoration: none;">Class 11 Notes</a>
+              <a href="/?class=12&amp;route=notes" style="padding: 8px 14px; border-radius: 10px; background: #f1f5f9; color: #1e293b; font-size: 13px; font-weight: 700; text-decoration: none;">Class 12 Notes</a>
+            </div>
+          </section>
+        </main>
+      </div>
+      <!-- SSR_ROOT_END -->
+    </div>
+
+    <!-- Fallback semantic content for search engines, AdSense crawlers, and non-JS clients -->
+    <noscript>
+      <main style="max-width: 960px; margin: 32px auto; padding: 24px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #1e293b; background: #ffffff; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+        <header style="border-bottom: 2px solid #e2e8f0; padding-bottom: 16px; margin-bottom: 24px;">
+          <h1 style="color: #0f766e; font-size: 26px; margin: 0 0 8px 0;">SmartStudy Hub — Free CBSE &amp; NCERT Classes 6–12 Educational Platform</h1>
+          <p style="color: #475569; margin: 0; font-size: 15px;">
+            Free, comprehensive, chapter-wise NCERT and CBSE study notes, formulas, syllabus guides, practice quizzes, and interactive learning modules.
+          </p>
+        </header>
+
+        <section style="margin-bottom: 28px;">
+          <h2 style="color: #1e293b; font-size: 20px; margin-bottom: 12px;">Curriculum &amp; Textbook Study Notes by Class</h2>
+          <ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; padding-left: 20px;">
+            <li><strong>Class 6:</strong> <a href="/?class=6&amp;route=notes">Mathematics (Ganita Prakash), Science (Curiosity), Social Science, English</a></li>
+            <li><strong>Class 7:</strong> <a href="/?class=7&amp;route=notes">Mathematics, Science, Social Science (Our Pasts, Our Environment), English</a></li>
+            <li><strong>Class 8:</strong> <a href="/?class=8&amp;route=notes">Mathematics, Science, Social Science (Resources &amp; Development), English</a></li>
+            <li><strong>Class 9:</strong> <a href="/?class=9&amp;route=notes">Mathematics, Science (Matter, Cell, Motion), Social Science, Information Technology (Code 402)</a></li>
+            <li><strong>Class 10:</strong> <a href="/?class=10&amp;route=notes">Mathematics, Science (Chemical Reactions, Light, Heredity), Social Science, Computer Applications (Code 165)</a></li>
+            <li><strong>Class 11:</strong> <a href="/?class=11&amp;route=notes">Physics (Kinematics, Thermodynamics), Chemistry, Mathematics, Biology, English Core</a></li>
+            <li><strong>Class 12:</strong> <a href="/?class=12&amp;route=notes">Physics (Electromagnetism, Optics), Chemistry, Mathematics, Biology, English Core</a></li>
+          </ul>
+        </section>
+
+        <section style="margin-bottom: 28px;">
+          <h2 style="color: #1e293b; font-size: 20px; margin-bottom: 12px;">Open Educational Resources</h2>
+          <ul style="padding-left: 20px;">
+            <li><a href="/?route=notes">Curriculum Study Notes &amp; Concept Guides</a> — Structured NCERT-aligned study guides, definitions, and formulas for Classes 6–12.</li>
+            <li><a href="/?route=tools">Student Calculators</a> — Percentage, CBSE grade band, attendance, and study target calculators.</li>
+            <li><a href="/?route=sources">Curriculum References &amp; Sources</a> — Official NCERT textbook alignment and educational framework details.</li>
+          </ul>
+        </section>
+
+        <footer style="border-top: 1px solid #e2e8f0; padding-top: 16px; margin-top: 32px; font-size: 13px; color: #64748b;">
+          <p>
+            <a href="/?route=about">About Us</a> · 
+            <a href="/?route=sources">Content Sources</a> · 
+            <a href="/?route=privacy">Privacy Policy</a> · 
+            <a href="/?route=terms">Terms of Service</a> · 
+            <a href="/?route=contact">Contact &amp; Support</a> · 
+            <a href="/sitemap.xml">XML Sitemap</a> · 
+            <a href="/ads.txt">ads.txt</a>
+          </p>
+          <p>© 2026 SmartStudy Hub. Independent educational study resource aligned with CBSE and NCERT curriculum frameworks.</p>
+        </footer>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+# =============================================================================
+# SmartStudy Hub — Authorized Digital Sellers (ads.txt)
+# Specification: IAB Tech Lab Authorized Digital Sellers v1.1
+# =============================================================================
+#
+# GOOGLE ADSENSE AUTHORIZED SELLER RECORD
+# Format: <Field #1: Domain>, <Field #2: Publisher Account ID>, <Field #3: Account Type>, <Field #4: Certification Authority ID>
+#
+# - Field #1: google.com (The domain name of the advertising system)
+# - Field #2: pub-2767233334595775 (Your specific Google AdSense publisher ID, matching ca-pub-2767233334595775)
+# - Field #3: DIRECT (You directly control the account associated with the domain)
+# - Field #4: f08c47fec0942fa0 (Google's canonical certification authority ID with the Trustworthy Accountability Group / TAG)
+#
+# NOTE: Do NOT add entries for third-party networks or exchanges unless you have an active,
+# approved publisher account with them. Google crawlers require this file at https://<your-domain>/ads.txt
+#
+google.com, pub-2767233334595775, DIRECT, f08c47fec0942fa0

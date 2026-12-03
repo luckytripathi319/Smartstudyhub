@@ -1,0 +1,6 @@
+{
+  "name": "SmartStudy Hub",
+  "description": "Free mobile-first CBSE & NCERT educational platform for Classes 6 to 12 with chapter-wise notes, practice quizzes, flashcards, study planner, progress tracking, and educational calculators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,790 @@
+{
+  "5DkxM2aNQub8ayJ5Obl1nts2In32": {
+    "bookmarkedChapterIds": [],
+    "completedChapterIds": [],
+    "readTopicIds": [],
+    "recentChapterIds": [
+      "c6-math-ch1",
+      "c6-math-ch5",
+      "c10-sci-ch1"
+    ],
+    "quizAttempts": [
+      {
+        "timestamp": "2026-10-26T14:48:58.456Z",
+        "subjectId": "science",
+        "scorePercent": 0,
+        "chapterTitle": "Ch 8: A Journey through States of Water",
+        "totalQuestions": 10,
+        "answers": [
+          {
+            "questionId": "c6-science-ch8-top-map-0-8",
+            "selectedIndex": 0,
+            "correctIndex": 1,
+            "isCorrect": false
+          },
+          {
+            "selectedIndex": null,
+            "questionId": "c6-science-ch8-top-map-2-0",
+            "isCorrect": false,
+            "correctIndex": 3
+          },
+          {
+            "questionId": "c6-science-ch8-def-term-3",
+            "correctIndex": 1,
+            "isCorrect": false,
+            "selectedIndex": null
+          },
+          {
+            "questionId": "c6-science-ch8-top-map-2-2",
+            "correctIndex": 2,
+            "isCorrect": false,
+            "selectedIndex": null
+          },
+          {
+            "questionId": "c6-science-ch8-top-map-2-1",
+            "selectedIndex": null,
+            "isCorrect": false,
+            "correctIndex": 2
+          },
+          {
+            "isCorrect": false,
+            "selectedIndex": null,
+            "correctIndex": 0,
+            "questionId": "c6-science-ch8-top-map-1-3"
+          },
+          {
+            "selectedIndex": null,
+            "correctIndex": 1,
+            "isCorrect": false,
+            "questionId": "c6-science-ch8-top-map-3-8"
+          },
+          {
+            "correctIndex": 3,
+            "isCorrect": false,
+            "selectedIndex": null,
+            "questionId": "c6-science-ch8-def-meaning-2"
+          },
+          {
+            "questionId": "c6-science-ch8-def-term-0",
+            "correctIndex": 1,
+            "selectedIndex": null,
+            "isCorrect": false
+          },
+          {
+            "selectedIndex": null,
+            "isCorrect": false,
+            "questionId": "c6-science-ch8-top-map-1-1",
+            "correctIndex": 3
+          }
+        ],
+        "id": "attempt-1793026138456",
+        "difficultySelected": "Mixed",
+        "classNum": 6,
+        "chapterId": "c6-science-ch8",
+        "correctCount": 0
+      },
+      {
+        "correctCount": 0,
+        "classNum": 9,
+        "chapterId": "all",
+        "timestamp": "2026-10-26T05:35:28.431Z",
+        "subjectId": "mathematics",
+        "chapterTitle": "All Mathematics Chapters (Class 9)",
+        "difficultySelected": "Mixed",
+        "answers": [
+          {
+            "selectedIndex": null,
+            "questionId": "c9-mathematics-ch2-subj-acad-85",
+            "isCorrect": false,
+            "correctIndex": 2
+          },
+          {
+            "questionId": "c9-mathematics-ch2-subj-acad-21",
+            "correctIndex": 3,
+            "isCorrect": false,
+            "selectedIndex": null
+          },
+          {
+            "correctIndex": 1,
+            "selectedIndex": null,
+            "questionId": "c9-mathematics-ch3-subj-acad-59",
+            "isCorrect": false
+          },
+          {
+            "correctIndex": 3,
+            "isCorrect": false,
+            "selectedIndex": null,
+            "questionId": "c9-math-ch1-math-acad-19"
+          },
+          {
+            "questionId": "c9-math-ch1-math-acad-5",
+            "correctIndex": 3,
+            "isCorrect": false,
+            "selectedIndex": null
+          },
+          {
+            "selectedIndex": null,
+            "isCorrect": false,
+            "questionId": "c9-mathematics-ch9-math-acad-73",
+            "correctIndex": 3
+          },
+          {
+            "questionId": "c9-mathematics-ch12-math-acad-38",
+            "isCorrect": false,
+            "correctIndex": 0,
+            "selectedIndex": null
+          },
+          {
+            "isCorrect": false,
+            "correctIndex": 3,
+            "selectedIndex": null,
+            "questionId": "c9-mathematics-ch4-subj-acad-70"
+          },
+          {
+            "correctIndex": 2,
+            "isCorrect": false,
+            "questionId": "c9-mathematics-ch10-math-acad-31",
+            "selectedIndex": null
+          },
+          {
+            "selectedIndex": null,
+            "questionId": "c9-mathematics-ch12-subj-acad-11",
+            "isCorrect": false,
+            "correctIndex": 1
+          }
+        ],
+        "scorePercent": 0,
+        "totalQuestions": 10,
+        "id": "attempt-1792992928431"
+      },
+      {
+        "chapterTitle": "All Mathematics Chapters (Class 9)",
+        "timestamp": "2026-10-26T05:35:19.897Z",
+        "subjectId": "mathematics",
+        "scorePercent": 0,
+        "classNum": 9,
+        "chapterId": "all",
+        "id": "attempt-1792992919897",
+        "totalQuestions": 10,
+        "correctCount": 0,
+        "answers": [
+          {
+            "questionId": "c9-mathematics-ch3-subj-acad-2",
+            "selectedIndex": null,
+            "correctIndex": 0,
+            "isCorrect": false
+          },
+          {
+            "correctIndex": 3,
+            "questionId": "c9-mathematics-ch4-subj-acad-0",
+            "isCorrect": false,
+            "selectedIndex": null
+          },
+          {
+            "questionId": "c9-mathematics-ch9-subj-acad-92",
+            "isCorrect": false,
+            "correctIndex": 1,
+            "selectedIndex": null
+          },
+          {
+            "correctIndex": 0,
+            "isCorrect": false,
+            "questionId": "c9-mathematics-ch12-subj-acad-4",
+            "selectedIndex": null
+          },
+          {
+            "isCorrect": false,
+            "selectedIndex": null,
+            "questionId": "c9-mathematics-ch3-subj-acad-24",
+            "correctIndex": 2
+          },
+          {
+            "questionId": "c9-mathematics-ch4-math-acad-54",
+            "correctIndex": 1,
+            "isCorrect": false,
+            "selectedIndex": null
+          },
+          {
+            "isCorrect": false,
+            "selectedIndex": null,
+            "correctIndex": 0,
+            "questionId": "c9-mathematics-ch8-subj-acad-60"
+          },
+          {
+            "correctIndex": 3,
+            "isCorrect": false,
+            "questionId": "c9-mathematics-ch3-math-acad-11",
+            "selectedIndex": null
+          },
+          {
+            "questionId": "c9-mathematics-ch11-math-acad-42",
+            "isCorrect": false,
+            "correctIndex": 0,
+            "selectedIndex": null
+          },
+          {
+            "questionId": "c9-mathematics-ch7-subj-acad-71",
+            "correctIndex": 2,
+            "isCorrect": false,
+            "selectedIndex": null
+          }
+        ],
+        "difficultySelected": "Mixed"
+      },
+      {
+        "scorePercent": 10,
+        "timestamp": "2026-10-25T14:33:20.207Z",
+        "subjectId": "mathematics",
+        "id": "attempt-1792938800207",
+        "chapterTitle": "All Mathematics Chapters (Class 6)",
+        "classNum": 6,
+        "correctCount": 1,
+        "answers": [
+          {
+            "selectedIndex": 0,
+            "isCorrect": false,
+            "questionId": "c6-math-ch6-subj-acad-25",
+            "correctIndex": 3
+          },
+          {
+            "questionId": "c6-math-ch6-subj-acad-63",
+            "isCorrect": false,
+            "correctIndex": 0,
+            "selectedIndex": 2
+          },
+          {
+            "selectedIndex": 1,
+            "questionId": "c6-math-ch7-math-acad-5",
+            "isCorrect": false,
+            "correctIndex": 0
+          },
+          {
+            "questionId": "c6-math-ch9-subj-acad-94",
+            "isCorrect": true,
+            "selectedIndex": 1,
+            "correctIndex": 1
+          },
+          {
+            "isCorrect": false,
+            "selectedIndex": 0,
+            "questionId": "c6-math-ch6-math-acad-9",
+            "correctIndex": 2
+          },
+          {
+            "questionId": "c6-math-ch1-math-acad-49",
+            "isCorrect": false,
+            "selectedIndex": 2,
+            "correctIndex": 1
+          },
+          {
+            "selectedIndex": 1,
+            "isCorrect": false,
+            "correctIndex": 2,
+            "questionId": "c6-math-ch8-subj-acad-91"
+          },
+          {
+            "correctIndex": 3,
+            "selectedIndex": null,
+            "questionId": "c6-math-ch8-subj-acad-23",
+            "isCorrect": false
+          },
+          {
+            "correctIndex": 3,
+            "selectedIndex": null,
+            "isCorrect": false,
+            "questionId": "c6-math-ch4-math-acad-9"
+          },
+          {
+            "questionId": "c6-math-ch4-math-acad-44",
+            "correctIndex": 1,
+            "isCorrect": false,
+            "selectedIndex": null
+          }
+        ],
+        "chapterId": "all",
+        "difficultySelected": "Mixed",
+        "totalQuestions": 10
+      },
+      {
+        "id": "attempt-1793107502732",
+        "timestamp": "2026-10-27T13:25:02.732Z",
+        "classNum": 6,
+        "subjectId": "science",
+        "chapterId": "c6-science-ch8",
+        "chapterTitle": "Ch 8: A Journey through States of Water",
+        "difficultySelected": "Mixed",
+        "totalQuestions": 10,
+        "correctCount": 1,
+        "scorePercent": 10,
+        "answers": [
+          {
+            "questionId": "gemini-quiz-1793107460099-p1-0",
+            "selectedIndex": 2,
+            "correctIndex": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": "gemini-quiz-1793107460099-p1-1",
+            "selectedIndex": 1,
+            "correctIndex": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": "gemini-quiz-1793107460099-p1-3",
+            "selectedIndex": 1,
+            "correctIndex": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": "gemini-quiz-1793107460099-p1-4",
+            "selectedIndex": null,
+            "correctIndex": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": "gemini-quiz-1793107460099-p1-5",
+            "selectedIndex": null,
+            "correctIndex": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": "gemini-quiz-1793107460099-p1-6",
+            "selectedIndex": null,
+            "correctIndex": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": "gemini-quiz-1793107460099-p1-7",
+            "selectedIndex": null,
+            "correctIndex": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": "gemini-quiz-1793107460099-p1-8",
+            "selectedIndex": null,
+            "correctIndex": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": "gemini-quiz-1793107460099-p1-9",
+            "selectedIndex": null,
+            "correctIndex": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": "gemini-quiz-1793107460099-p1-10",
+            "selectedIndex": null,
+            "correctIndex": 1,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "difficultySelected": "Mixed",
+        "chapterTitle": "Ch 4: Acids, Bases and Salts",
+        "correctCount": 6,
+        "subjectId": "science",
+        "timestamp": "2026-11-06T14:26:02.500Z",
+        "answers": [
+          {
+            "correctIndex": 1,
+            "selectedIndex": 1,
+            "questionId": "gemini-quiz-1793974984564-p1-0",
+            "isCorrect": true
+          },
+          {
+            "isCorrect": false,
+            "correctIndex": 1,
+            "questionId": "gemini-quiz-1793974984564-p1-1",
+            "selectedIndex": 2
+          },
+          {
+            "isCorrect": true,
+            "selectedIndex": 2,
+            "correctIndex": 2,
+            "questionId": "gemini-quiz-1793974984564-p1-2"
+          },
+          {
+            "questionId": "gemini-quiz-1793974984564-p1-3",
+            "isCorrect": false,
+            "correctIndex": 1,
+            "selectedIndex": 0
+          },
+          {
+            "questionId": "gemini-quiz-1793974984564-p1-4",
+            "isCorrect": false,
+            "correctIndex": 3,
+            "selectedIndex": 0
+          },
+          {
+            "correctIndex": 3,
+            "questionId": "gemini-quiz-1793974984564-p1-5",
+            "isCorrect": false,
+            "selectedIndex": 1
+          },
+          {
+            "isCorrect": true,
+            "correctIndex": 1,
+            "questionId": "gemini-quiz-1793974984564-p1-6",
+            "selectedIndex": 1
+          },
+          {
+            "isCorrect": true,
+            "selectedIndex": 3,
+            "questionId": "gemini-quiz-1793974984564-p1-7",
+            "correctIndex": 3
+          },
+          {
+            "isCorrect": true,
+            "selectedIndex": 0,
+            "questionId": "gemini-quiz-1793974984564-p1-8",
+            "correctIndex": 0
+          },
+          {
+            "questionId": "gemini-quiz-1793974984564-p1-9",
+            "isCorrect": true,
+            "correctIndex": 3,
+            "selectedIndex": 3
+          }
+        ],
+        "scorePercent": 60,
+        "chapterId": "c7-science-ch4",
+        "id": "attempt-1793975162500",
+        "totalQuestions": 10,
+        "classNum": 7
+      },
+      {
+        "difficultySelected": "Mixed",
+        "chapterId": "c9-mathematics-ch3",
+        "scorePercent": 50,
+        "answers": [
+          {
+            "isCorrect": true,
+            "correctIndex": 0,
+            "selectedIndex": 0,
+            "questionId": "gemini-quiz-1793895516657-p1-0"
+          },
+          {
+            "correctIndex": 1,
+            "isCorrect": true,
+            "questionId": "gemini-quiz-1793895516657-p1-1",
+            "selectedIndex": 1
+          },
+          {
+            "selectedIndex": 1,
+            "questionId": "gemini-quiz-1793895516657-p1-3",
+            "correctIndex": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": "gemini-quiz-1793895516657-p1-4",
+            "isCorrect": true,
+            "selectedIndex": 3,
+            "correctIndex": 3
+          },
+          {
+            "questionId": "gemini-quiz-1793895516657-p1-5",
+            "selectedIndex": 2,
+            "correctIndex": 1,
+            "isCorrect": false
+          },
+          {
+            "correctIndex": 2,
+            "questionId": "gemini-quiz-1793895516657-p1-6",
+            "isCorrect": true,
+            "selectedIndex": 2
+          },
+          {
+            "isCorrect": false,
+            "correctIndex": 1,
+            "questionId": "gemini-quiz-1793895516657-p1-7",
+            "selectedIndex": 0
+          },
+          {
+            "selectedIndex": 3,
+            "correctIndex": 3,
+            "questionId": "gemini-quiz-1793895516657-p1-8",
+            "isCorrect": true
+          },
+          {
+            "isCorrect": false,
+            "selectedIndex": 2,
+            "questionId": "gemini-quiz-1793895516657-p1-9",
+            "correctIndex": 3
+          },
+          {
+            "questionId": "gemini-quiz-1793895516657-p1-10",
+            "isCorrect": false,
+            "correctIndex": 1,
+            "selectedIndex": null
+          }
+        ],
+        "classNum": 9,
+        "subjectId": "mathematics",
+        "id": "attempt-1793895623875",
+        "correctCount": 5,
+        "totalQuestions": 10,
+        "timestamp": "2026-11-05T16:20:23.875Z",
+        "chapterTitle": "Ch 3: The World of Numbers (Real Number Systems)"
+      },
+      {
+        "subjectId": "mathematics",
+        "totalQuestions": 10,
+        "id": "attempt-1793895513131",
+        "scorePercent": 10,
+        "chapterTitle": "Ch 3: The World of Numbers (Real Number Systems)",
+        "correctCount": 1,
+        "timestamp": "2026-11-05T16:18:33.131Z",
+        "difficultySelected": "Mixed",
+        "answers": [
+          {
+            "questionId": "gemini-quiz-1793895490978-p1-0",
+            "isCorrect": true,
+            "correctIndex": 0,
+            "selectedIndex": 0
+          },
+          {
+            "isCorrect": false,
+            "correctIndex": 0,
+            "questionId": "gemini-quiz-1793895490978-p1-1",
+            "selectedIndex": null
+          },
+          {
+            "correctIndex": 3,
+            "isCorrect": false,
+            "questionId": "gemini-quiz-1793895490978-p1-2",
+            "selectedIndex": null
+          },
+          {
+            "questionId": "gemini-quiz-1793895490978-p1-3",
+            "selectedIndex": null,
+            "isCorrect": false,
+            "correctIndex": 0
+          },
+          {
+            "questionId": "gemini-quiz-1793895490978-p1-4",
+            "selectedIndex": null,
+            "isCorrect": false,
+            "correctIndex": 1
+          },
+          {
+            "isCorrect": false,
+            "questionId": "gemini-quiz-1793895490978-p1-5",
+            "correctIndex": 0,
+            "selectedIndex": null
+          },
+          {
+            "isCorrect": false,
+            "selectedIndex": null,
+            "correctIndex": 0,
+            "questionId": "gemini-quiz-1793895490978-p1-6"
+          },
+          {
+            "selectedIndex": null,
+            "correctIndex": 3,
+            "questionId": "gemini-quiz-1793895490978-p1-7",
+            "isCorrect": false
+          },
+          {
+            "selectedIndex": null,
+            "questionId": "gemini-quiz-1793895490978-p1-8",
+            "correctIndex": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": "gemini-quiz-1793895490978-p1-9",
+            "selectedIndex": null,
+            "correctIndex": 2,
+            "isCorrect": false
+          }
+        ],
+        "classNum": 9,
+        "chapterId": "c9-mathematics-ch3"
+      }
+    ],
+    "recentQuizQuestionIds": [
+      "gemini-quiz-1793107509309-p1-0",
+      "gemini-quiz-1793107509309-p1-1",
+      "gemini-quiz-1793107509309-p1-3",
+      "gemini-quiz-1793107509309-p1-4",
+      "gemini-quiz-1793107509309-p1-5",
+      "gemini-quiz-1793107509309-p1-6",
+      "gemini-quiz-1793107509309-p1-7",
+      "gemini-quiz-1793107509309-p1-8",
+      "gemini-quiz-1793107509309-p1-9",
+      "gemini-quiz-1793107509309-p1-10",
+      "gemini-quiz-1793107460099-p1-0",
+      "gemini-quiz-1793107460099-p1-1",
+      "gemini-quiz-1793107460099-p1-3",
+      "gemini-quiz-1793107460099-p1-4",
+      "gemini-quiz-1793107460099-p1-5",
+      "gemini-quiz-1793107460099-p1-6",
+      "gemini-quiz-1793107460099-p1-7",
+      "gemini-quiz-1793107460099-p1-8",
+      "gemini-quiz-1793107460099-p1-9",
+      "gemini-quiz-1793107460099-p1-10",
+      "c6-science-ch8-ar-d-3",
+      "c6-science-ch8-def-term-1",
+      "c6-science-ch8-ex-0",
+      "c6-science-ch8-ar-b-8",
+      "c6-science-ch8-def-term-3",
+      "c6-science-ch8-def-term-0",
+      "c6-science-ch8-ar-c-0",
+      "c6-science-ch8-def-term-2",
+      "c6-science-ch8-pair-stmt-both-3",
+      "c6-science-ch8-ar-b-4",
+      "c6-science-ch8-ar-a-0"
+    ],
+    "customQuestions": [],
+    "customFlashcards": [],
+    "flashcardStatuses": {},
+    "flashcardSm2States": {},
+    "studyTasks": [],
+    "dailyGoalMinutes": 60,
+    "examDate": "",
+    "timetableSlots": [
+      {
+        "day": "Monday",
+        "endTime": "18:00",
+        "id": "tt-default-1",
+        "startTime": "17:00",
+        "subject": "Mathematics",
+        "topicOrGoal": "Ganita Prakash Chapter 1 & 2 Revision"
+      }
+    ],
+    "savedAiItems": [],
+    "chatMessages": [
+      {
+        "id": "chat-u-1793886918034",
+        "modelUsed": "gemini-3.8-flash",
+        "role": "user",
+        "tutorRole": "general_ai",
+        "timestamp": "2026-11-05T13:55:18.034Z",
+        "text": "national vegetable of india"
+      },
+      {
+        "timestamp": "2026-11-05T13:55:18.036Z",
+        "id": "chat-m-1793886918036",
+        "text": "Hi Samarth! The **Indian Pumpkin** (popularly known as *Kaddu* or *Pethu*) is considered the national vegetable of India.\n\nIt is recognized for its versatility and its ability to grow across almost all parts of the country with minimal soil requirements. In biological terms, it belongs to the family **Cucurbitaceae**, and its scientific name is *$Cucurbita \\: maxima$*.\n\nSince you are a Class 9 Science student, you might find it interesting that while it is used as a vegetable in cooking, botanically it is classified as a **fruit** because it contains seeds and develops from the flower of a plant.",
+        "tutorRole": "general_ai",
+        "role": "model",
+        "modelUsed": "gemini-3-flash-preview (Free Gemini API)"
+      },
+      {
+        "text": "C u c u r b i t a   m a x i m a Cucurbitamaxima. means?",
+        "modelUsed": "gemini-3.8-flash",
+        "tutorRole": "general_ai",
+        "role": "user",
+        "timestamp": "2026-11-05T13:55:56.424Z",
+        "id": "chat-u-1793886956424"
+      },
+      {
+        "text": "Great question, Samarth! $Cucurbita \\: maxima$ is the **scientific name** for the pumpkin. \n\nIn biology, every living organism has a two-part name (called **Binomial Nomenclature**). Here is the breakdown of what these two words mean:\n\n1.  **Genus ($Cucurbita$):** This is the group name. The word comes from the Latin word for a **gourd** or a **melon**.\n2.  **Species ($maxima$):** This is the specific name. In Latin, *maxima* means **\"the largest\"** or **\"greatest.\"**\n\nSo, the name literally describes it as a \"large gourd.\" \n\nSince you are in Class 9, you will study this system of naming in the chapter **Diversity in Living Organisms**. This system was introduced by **Carl Linnaeus** to ensure that scientists all over the world use the same name for the same plant or animal, regardless of their local language.",
+        "modelUsed": "gemini-3-flash-preview (Free Gemini API)",
+        "tutorRole": "general_ai",
+        "id": "chat-m-1793886956426",
+        "role": "model",
+        "timestamp": "2026-11-05T13:55:56.426Z"
+      },
+      {
+        "modelUsed": "gemini-3.8-flash",
+        "role": "user",
+        "tutorRole": "general_ai",
+        "text": "on google ir is shoowing cucurbita mashima",
+        "id": "chat-u-1793887028642",
+        "timestamp": "2026-11-05T13:57:08.642Z"
+      },
+      {
+        "modelUsed": "gemini-3-flash-preview (Free Gemini API)",
+        "id": "chat-m-1793887028643",
+        "text": "It looks like there might be a slight spelling confusion! The correct biological name is **$Cucurbita \\: maxima$**. \n\nThe word \"mashima\" isn't a standard botanical term. It is very likely a typo or a misspelling on the webpage you saw. In Science, especially in **Binomial Nomenclature** (the naming system you'll study in Class 9), even one letter can change the meaning, but in this case, **$maxima$** is the globally accepted species name.\n\nHere is why it is called that:\n*   **Latin origin:** In Latin, *maxima* means \"largest.\" Since this species of pumpkin includes the giant pumpkins that can grow to massive sizes, the name fits perfectly.\n*   **Common species:** Other related species you might come across are *$Cucurbita \\: pepo$* (regular field pumpkins) and *$Cucurbita \\: moschata$* (musk pumpkins).\n\nIf you see \"mashima\" anywhere else, it's definitely an error. Stick with **$Cucurbita \\: maxima$** for your school notes or exams!",
+        "tutorRole": "general_ai",
+        "timestamp": "2026-11-05T13:57:08.643Z",
+        "role": "model"
+      },
+      {
+        "tutorRole": "general_ai",
+        "modelUsed": "gemini-3.8-flash",
+        "text": "hello i wanna increase my typing speed how i can do so",
+        "timestamp": "2026-11-05T13:59:08.116Z",
+        "id": "chat-u-1793887148116",
+        "role": "user"
+      },
+      {
+        "role": "model",
+        "timestamp": "2026-11-05T13:59:08.117Z",
+        "id": "chat-m-1793887148117",
+        "tutorRole": "general_ai",
+        "text": "Hi Samarth! Improving your typing speed is a fantastic goal, especially since it will help you take notes faster and handle coding or computer-based exams more efficiently as you move into higher classes.\n\nHere is a step-by-step guide to help you type faster:\n\n### 1. Learn the \"Home Row\"\nInstead of using two fingers (the \"hunt and peck\" method), you should use all ten fingers. Place your fingers on the **Home Row**:\n*   **Left Hand:** $A, S, D, F$\n*   **Right Hand:** $J, K, L, ;$\n*   Your thumbs should rest on the **Space Bar**.\n\n### 2. Don’t Look at the Keyboard\nThis is the hardest but most important rule. Your goal is to develop **muscle memory**. If you make a mistake, try to feel for the correct key without looking down. Most keyboards have small raised bumps on the **F** and **J** keys to help you find your position by touch.\n\n### 3. Use the Best Practice Websites\nThere are some great free tools designed to make typing practice feel like a game:\n*   **TypingClub:** Excellent for beginners to learn finger placement.\n*   **Monkeytype:** Very popular for testing speed and has a clean, customizable interface.\n*   **10FastFingers:** Great for quick 1-minute tests to track your progress.\n*   **Nitro Type:** A racing game where your car moves faster the quicker you type.\n\n### 4. Focus on Accuracy First\nDon't try to type fast immediately. If you make a lot of mistakes, your speed will actually drop because you have to keep hitting backspace. Aim for **95% to 98% accuracy**. Once your fingers know where the keys are, speed will come naturally.\n\n### 5. Practice Daily\nEven 10 to 15 minutes a day is better than one long session a week. Since you are in Class 9, you can try typing out your Science or History notes—this way, you are studying and practicing typing at the same time!\n\nHow many words per minute (WPM) can you type right now? If you don't know, try a quick test on Monkeytype and let me know!",
+        "modelUsed": "gemini-3-flash-preview (Free Gemini API)"
+      },
+      {
+        "modelUsed": "gemini-3.8-flash",
+        "role": "user",
+        "id": "chat-u-1793887247816",
+        "tutorRole": "general_ai",
+        "text": "ok so i am pretty weaak at point no 2 i can even type a single word without seeing keyboard",
+        "timestamp": "2026-11-05T14:00:47.816Z"
+      },
+      {
+        "timestamp": "2026-11-05T14:00:47.817Z",
+        "role": "model",
+        "id": "chat-m-1793887247817",
+        "modelUsed": "gemini-3-flash-preview (Free Gemini API)",
+        "text": "Don’t worry, Samarth! Almost everyone starts that way. It’s called \"Touch Typing,\" and it’s a skill that takes a bit of time to build. The reason you can't do it right now is simply that your **muscle memory** hasn't been trained yet.\n\nSince you are a Science student, think of it like learning to ride a cycle—at first, you have to look at the pedals, but eventually, your legs just know what to do.\n\nHere is a 3-step plan to help you stop looking at the keyboard:\n\n### 1. Find the \"Bumps\" (The F and J Keys)\nPut your index fingers on the keyboard right now. Feel the **F** and **J** keys. Do you feel a tiny raised line or bump on them?\n*   **Left Index Finger** stays on **F**.\n*   **Right Index Finger** stays on **J**.\nThese bumps are your \"home base.\" Every time you feel them, you know exactly where your hands are without looking.\n\n### 2. The \"Cover-up\" Trick\nIf you find it impossible to stop looking, try this: \n*   Place a **light cloth or a towel** over your hands and the keyboard.\n*   This forces your brain to \"feel\" the distance between keys instead of \"seeing\" them. \n*   It will be very frustrating for the first 15 minutes, but your brain will learn 10x faster this way.\n\n### 3. Start with \"Muscle Memory\" Drills\nDon't try to type full sentences yet. Just practice these small patterns for 5 minutes without looking:\n*   Type: `f f f` (space) `j j j` (space) `d d d` (space) `k k k`\n*   Then try simple words: `as`, `ask`, `all`, `dad`, `fall` (these only use the middle row).\n\n### Important Tip:\nYour speed will actually **slow down** at first. You might go from 20 WPM to 5 WPM. **This is normal.** Don't give up! Once your brain \"clicks\" and remembers the positions, your speed will jump to 40 or 50 WPM very quickly.\n\nTry typing just your name **\"Samarth\"** five times without looking at the keys. How many times did you get it right?",
+        "tutorRole": "general_ai"
+      },
+      {
+        "tutorRole": "general_ai",
+        "modelUsed": "gemini-3.8-flash",
+        "role": "user",
+        "timestamp": "2026-11-05T14:07:17.003Z",
+        "text": "fff jjj",
+        "id": "chat-u-1793887637003"
+      },
+      {
+        "timestamp": "2026-11-05T14:07:17.004Z",
+        "role": "model",
+        "id": "chat-m-1793887637004",
+        "modelUsed": "gemini-3-flash-preview (Free Gemini API)",
+        "tutorRole": "general_ai",
+        "text": "That’s a great start, Samarth! You just took the first step toward **Touch Typing**. By typing those keys without looking, you are teaching your brain exactly where the \"Home Row\" is.\n\nNow, let’s add the next two fingers. Try this drill without looking at the keyboard (remember to feel for the bumps on **F** and **J**):\n\n1.  Type: `fff jjj` (space) `ddd kkk` (space) `sss lll`\n2.  Now try a small word: `as` (space) `as` (space) `as`\n3.  Then try: `dad` (space) `dad` (space) `dad`\n\n**Pro Tip:** Keep your back straight and your wrists slightly lifted, not resting heavily on the desk. This helps your fingers move more freely.\n\nKeep practicing these for 2 minutes. Once you feel comfortable with these keys, we can move to the top row (QWERTY)! How did the `ddd kkk` part go?"
+      },
+      {
+        "timestamp": "2026-11-05T16:26:26.412Z",
+        "text": "yeah i am liitle bit comfortab;e with this ss aa dd kk not so much good but ok ok now top row",
+        "tutorRole": "general_ai",
+        "id": "chat-u-1793895986412",
+        "role": "user",
+        "modelUsed": "gemini-3.8-flash"
+      },
+      {
+        "text": "Notice: AI Tutor could not reach Gemini right now ({\"error\":{\"code\":503,\"message\":\"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\"status\":\"UNAVAILABLE\"}}). Please click Retry.",
+        "timestamp": "2026-11-05T16:26:26.414Z",
+        "id": "chat-m-1793895986414",
+        "role": "model",
+        "tutorRole": "general_ai",
+        "modelUsed": "gemini-3.8-flash (Free Gemini API)"
+      },
+      {
+        "tutorRole": "general_ai",
+        "id": "chat-u-1793896050420",
+        "text": "yeah i am liitle bit comfortab;e with this ss aa dd kk not so much good but ok ok now top row",
+        "modelUsed": "gemini-3.8-flash",
+        "timestamp": "2026-11-05T16:27:30.420Z",
+        "role": "user"
+      },
+      {
+        "tutorRole": "general_ai",
+        "role": "model",
+        "modelUsed": "gemini-3.8-flash (Free Gemini API)",
+        "text": "",
+        "timestamp": "2026-11-05T16:27:30.421Z",
+        "id": "chat-m-1793896050421"
+      }
+    ],
+    "customChapters": [],
+    "learnedFlashcardIds": [],
+    "updatedAt": "2026-11-07T12:07:41.401Z"
+  }
+}

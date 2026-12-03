@@ -1,0 +1,254 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated student profile and study preferences stored per user.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the student owner.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "description": "Verified Google account email address of the student.",
+          "minLength": 3,
+          "maxLength": 254
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Display name of the student.",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "preferredClass": {
+          "type": "integer",
+          "description": "Selected CBSE/NCERT class (6 to 12)."
+        },
+        "bookmarkedChapterIds": {
+          "type": "array",
+          "description": "Bounded list of bookmarked chapter IDs (max 100)."
+        },
+        "completedChapterIds": {
+          "type": "array",
+          "description": "Bounded list of completed chapter IDs (max 100)."
+        },
+        "readTopicIds": {
+          "type": "array",
+          "description": "Bounded list of read topic IDs (max 200)."
+        },
+        "learnedFlashcardIds": {
+          "type": "array",
+          "description": "Bounded list of mastered flashcard IDs (max 200)."
+        },
+        "preferredStream": {
+          "type": "string",
+          "description": "Academic stream or focus area.",
+          "maxLength": 120
+        },
+        "targetExam": {
+          "type": "string",
+          "description": "Target exam (e.g. CBSE Boards, JEE, NEET).",
+          "maxLength": 160
+        },
+        "schoolName": {
+          "type": "string",
+          "description": "Student school or institution name.",
+          "maxLength": 160
+        },
+        "bio": {
+          "type": "string",
+          "description": "Personalized student bio.",
+          "maxLength": 1000
+        },
+        "learningGoals": {
+          "type": "string",
+          "description": "Student academic learning goals.",
+          "maxLength": 1000
+        },
+        "unlockedArgonCredits": {
+          "type": "integer",
+          "description": "Unlocked premium credits for AI Argon tutor."
+        },
+        "role": {
+          "type": "string",
+          "description": "Role of the user (user or admin)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was last updated."
+        }
+      },
+      "required": [
+        "uid",
+        "email",
+        "displayName",
+        "preferredClass",
+        "bookmarkedChapterIds",
+        "completedChapterIds",
+        "readTopicIds",
+        "learnedFlashcardIds",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "StudyTask": {
+      "title": "StudyTask",
+      "description": "Scheduled study planner task belonging to a specific student.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the student owner.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "description": "Study task title.",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "subjectId": {
+          "type": "string",
+          "description": "Subject identifier.",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "classNum": {
+          "type": "integer",
+          "description": "Class number (6 to 12)."
+        },
+        "dueDate": {
+          "type": "string",
+          "description": "Task due date in YYYY-MM-DD format.",
+          "minLength": 10,
+          "maxLength": 10
+        },
+        "dueTime": {
+          "type": "string",
+          "description": "Task reminder time in HH:MM format.",
+          "minLength": 0,
+          "maxLength": 10
+        },
+        "priority": {
+          "type": "string",
+          "description": "Task priority level.",
+          "enum": ["High", "Medium", "Low"]
+        },
+        "completed": {
+          "type": "boolean",
+          "description": "Whether the study task is completed."
+        },
+        "reminderEnabled": {
+          "type": "boolean",
+          "description": "Whether Web Notification reminder is enabled."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the task was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the task was last updated."
+        }
+      },
+      "required": [
+        "uid",
+        "title",
+        "subjectId",
+        "classNum",
+        "dueDate",
+        "dueTime",
+        "priority",
+        "completed",
+        "reminderEnabled",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ChatMessageRecord": {
+      "title": "ChatMessageRecord",
+      "description": "Persisted Gemini Study Tutor chat turn for a student.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the student owner.",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "role": {
+          "type": "string",
+          "description": "Message sender role.",
+          "enum": ["user", "model"]
+        },
+        "text": {
+          "type": "string",
+          "description": "Message markdown text.",
+          "minLength": 1,
+          "maxLength": 12000
+        },
+        "modelUsed": {
+          "type": "string",
+          "description": "Gemini model identifier used for this turn.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "tutorRole": {
+          "type": "string",
+          "description": "Selected system instruction tutor persona.",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the message was recorded."
+        }
+      },
+      "required": [
+        "uid",
+        "role",
+        "text",
+        "modelUsed",
+        "tutorRole",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Root user profile document containing student preferences and bounded progress arrays."
+    },
+    "/users/{userId}/studyTasks/{taskId}": {
+      "schema": {
+        "$ref": "#/entities/StudyTask"
+      },
+      "description": "Subcollection of scheduled study planner tasks owned by userId."
+    },
+    "/users/{userId}/chatMessages/{messageId}": {
+      "schema": {
+        "$ref": "#/entities/ChatMessageRecord"
+      },
+      "description": "Subcollection of Gemini Study Tutor chat messages owned by userId."
+    }
+  }
+}

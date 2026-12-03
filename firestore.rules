@@ -1,0 +1,332 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Pillar 4.1: Global Safety Net (Default-Deny Catch-All)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Phase 3: Reusable Hardened Global Helpers
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && (request.auth.token.email_verified == true || isAdmin());
+    }
+
+    function isAdmin() {
+      return isSignedIn() && request.auth.token.email_verified == true && request.auth.token.email == 'luckytripathi319@gmail.com';
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidBoundedStringList(arr, maxLen) {
+      return arr is list && arr.size() <= maxLen && (arr.size() == 0 || (arr[0] is string && arr[0].size() <= 128));
+    }
+
+    // Pillar 2: Validation Blueprints (The "Anti-Update-Gap")
+    function isValidUserProfile(data) {
+      return data.keys().hasAll([
+          'uid',
+          'email',
+          'displayName',
+          'preferredClass',
+          'bookmarkedChapterIds',
+          'completedChapterIds',
+          'readTopicIds',
+          'learnedFlashcardIds',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid',
+          'email',
+          'displayName',
+          'preferredClass',
+          'preferredStream',
+          'targetExam',
+          'schoolName',
+          'bio',
+          'learningGoals',
+          'unlockedArgonCredits',
+          'role',
+          'plan',
+          'subscriptionPlan',
+          'subscriptionStatus',
+          'subscriptionStartAt',
+          'subscriptionEndAt',
+          'subscriptionProvider',
+          'subscriptionReference',
+          'bookmarkedChapterIds',
+          'completedChapterIds',
+          'readTopicIds',
+          'learnedFlashcardIds',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        isValidId(data.uid) &&
+        data.email is string && data.email.size() >= 3 && data.email.size() <= 254 &&
+        data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 120 &&
+        data.preferredClass is int && data.preferredClass >= 6 && data.preferredClass <= 12 &&
+        (!('preferredStream' in data) || data.preferredStream == null || (data.preferredStream is string && data.preferredStream.size() <= 120)) &&
+        (!('targetExam' in data) || data.targetExam == null || (data.targetExam is string && data.targetExam.size() <= 160)) &&
+        (!('schoolName' in data) || data.schoolName == null || (data.schoolName is string && data.schoolName.size() <= 160)) &&
+        (!('bio' in data) || data.bio == null || (data.bio is string && data.bio.size() <= 1000)) &&
+        (!('learningGoals' in data) || data.learningGoals == null || (data.learningGoals is string && data.learningGoals.size() <= 1000)) &&
+        (!('unlockedArgonCredits' in data) || data.unlockedArgonCredits == null || (data.unlockedArgonCredits is int && data.unlockedArgonCredits >= 0)) &&
+        (!('role' in data) || (data.role in ['user', 'admin'])) &&
+        (!('plan' in data) || (data.plan is string && data.plan in ['free', 'premium'])) &&
+        (!('subscriptionPlan' in data) || (data.subscriptionPlan is string && data.subscriptionPlan in ['free', 'premium'])) &&
+        (!('subscriptionStatus' in data) || (data.subscriptionStatus is string && data.subscriptionStatus in ['active', 'inactive', 'expired', 'cancelled'])) &&
+        (!('subscriptionStartAt' in data) || data.subscriptionStartAt == null || (data.subscriptionStartAt is string && data.subscriptionStartAt.size() <= 40)) &&
+        (!('subscriptionEndAt' in data) || data.subscriptionEndAt == null || (data.subscriptionEndAt is string && data.subscriptionEndAt.size() <= 40)) &&
+        (!('subscriptionProvider' in data) || data.subscriptionProvider == null || (data.subscriptionProvider is string && data.subscriptionProvider.size() <= 40)) &&
+        (!('subscriptionReference' in data) || data.subscriptionReference == null || (data.subscriptionReference is string && data.subscriptionReference.size() <= 120)) &&
+        isValidBoundedStringList(data.bookmarkedChapterIds, 100) &&
+        isValidBoundedStringList(data.completedChapterIds, 100) &&
+        isValidBoundedStringList(data.readTopicIds, 200) &&
+        isValidBoundedStringList(data.learnedFlashcardIds, 200) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidStudyTask(data) {
+      return data.keys().hasAll([
+          'uid',
+          'title',
+          'subjectId',
+          'classNum',
+          'dueDate',
+          'dueTime',
+          'priority',
+          'completed',
+          'reminderEnabled',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid',
+          'title',
+          'description',
+          'subjectId',
+          'chapterId',
+          'classNum',
+          'dueDate',
+          'dueTime',
+          'durationMinutes',
+          'priority',
+          'completed',
+          'reminderEnabled',
+          'notifiedAt',
+          'createdAt',
+          'updatedAt'
+        ]) &&
+        data.uid == request.auth.uid &&
+        isValidId(data.uid) &&
+        data.title is string && data.title.size() >= 1 && data.title.size() <= 200 &&
+        data.subjectId is string && data.subjectId.size() >= 1 && data.subjectId.size() <= 64 &&
+        data.classNum is int && data.classNum >= 6 && data.classNum <= 12 &&
+        data.dueDate is string && data.dueDate.size() == 10 &&
+        data.dueTime is string && data.dueTime.size() <= 10 &&
+        data.priority is string && data.priority.size() <= 16 && data.priority in ['High', 'Medium', 'Low'] &&
+        data.completed is bool &&
+        data.reminderEnabled is bool &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidChatMessage(data) {
+      return data.keys().hasAll([
+          'uid',
+          'role',
+          'text',
+          'modelUsed',
+          'tutorRole',
+          'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid',
+          'role',
+          'text',
+          'modelUsed',
+          'tutorRole',
+          'createdAt'
+        ]) &&
+        data.uid == request.auth.uid &&
+        isValidId(data.uid) &&
+        data.role is string && data.role.size() <= 16 && data.role in ['user', 'model'] &&
+        data.text is string && data.text.size() >= 1 && data.text.size() <= 12000 &&
+        data.modelUsed is string && data.modelUsed.size() >= 1 && data.modelUsed.size() <= 80 &&
+        data.tutorRole is string && data.tutorRole.size() >= 1 && data.tutorRole.size() <= 80 &&
+        data.createdAt is timestamp;
+    }
+
+    // Collection 1: /users/{userId}
+    match /users/{userId} {
+      allow get: if (isOwner(userId) || isAdmin()) && isValidId(userId);
+      allow list: if isAdmin() || (isOwner(userId) && existing().uid == request.auth.uid);
+      allow create: if isValidId(userId) && (
+        isAdmin() ||
+        (isVerifiedUser() &&
+          isOwner(userId) &&
+          incoming().uid == request.auth.uid &&
+          isValidUserProfile(incoming()) &&
+          (!('plan' in incoming()) || incoming().plan == 'free') &&
+          (!('subscriptionPlan' in incoming()) || incoming().subscriptionPlan == 'free') &&
+          (!('role' in incoming()) || incoming().role == 'user') &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time)
+      );
+      allow update: if isValidId(userId) && (
+        // Allow verified Admin to update user role & subscription plan
+        (isAdmin() &&
+          (!('plan' in incoming()) || incoming().plan in ['free', 'premium']) &&
+          (!('subscriptionPlan' in incoming()) || incoming().subscriptionPlan in ['free', 'premium']) &&
+          (!('subscriptionStatus' in incoming()) || incoming().subscriptionStatus in ['active', 'inactive', 'expired', 'cancelled']) &&
+          (!('role' in incoming()) || incoming().role in ['user', 'admin'])
+        ) ||
+        // Allow student owner to update profile fields & study preferences (never role or plan)
+        (isValidUserProfile(incoming()) &&
+          isVerifiedUser() &&
+          isOwner(userId) &&
+          incoming().uid == existing().uid &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'displayName',
+            'preferredClass',
+            'preferredStream',
+            'targetExam',
+            'schoolName',
+            'bio',
+            'learningGoals',
+            'unlockedArgonCredits',
+            'bookmarkedChapterIds',
+            'completedChapterIds',
+            'readTopicIds',
+            'learnedFlashcardIds',
+            'updatedAt'
+          ])
+        )
+      );
+
+      allow delete: if (isOwner(userId) || isAdmin()) && isValidId(userId);
+
+      // Subcollection 2: /users/{userId}/studyTasks/{taskId}
+      match /studyTasks/{taskId} {
+        allow get: if isOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(taskId) &&
+          exists(/databases/$(database)/documents/users/$(userId));
+
+        allow list: if isOwner(userId) &&
+          existing().uid == request.auth.uid;
+
+        allow create: if isVerifiedUser() &&
+          isOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(taskId) &&
+          isValidStudyTask(incoming()) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time &&
+          exists(/databases/$(database)/documents/users/$(userId));
+
+        allow update: if isValidStudyTask(incoming()) &&
+          isVerifiedUser() &&
+          isOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(taskId) &&
+          incoming().uid == existing().uid &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          exists(/databases/$(database)/documents/users/$(userId));
+
+        allow delete: if isVerifiedUser() &&
+          isOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(taskId) &&
+          exists(/databases/$(database)/documents/users/$(userId));
+      }
+
+      // Subcollection 3: /users/{userId}/chatMessages/{messageId}
+      match /chatMessages/{messageId} {
+        allow get: if isOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(messageId) &&
+          exists(/databases/$(database)/documents/users/$(userId));
+
+        allow list: if isOwner(userId) &&
+          existing().uid == request.auth.uid;
+
+        allow create: if isVerifiedUser() &&
+          isOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(messageId) &&
+          isValidChatMessage(incoming()) &&
+          incoming().createdAt == request.time &&
+          exists(/databases/$(database)/documents/users/$(userId));
+
+        allow update: if false;
+
+        allow delete: if isVerifiedUser() &&
+          isOwner(userId) &&
+          isValidId(userId) &&
+          isValidId(messageId) &&
+          exists(/databases/$(database)/documents/users/$(userId));
+      }
+
+      // Subcollection 4: /users/{userId}/rpgProfile/{docId}
+      match /rpgProfile/{docId} {
+        allow read, write: if (isOwner(userId) || isAdmin()) && isValidId(userId);
+      }
+
+      // Subcollection 5: /users/{userId}/dailyUsage/{docId}
+      match /dailyUsage/{docId} {
+        allow read, write: if (isOwner(userId) || isAdmin()) && isValidId(userId);
+      }
+
+      // Subcollection 6: /users/{userId}/studyData/{docId}
+      match /studyData/{docId} {
+        allow read, write: if (isOwner(userId) || isAdmin()) && isValidId(userId);
+      }
+
+      // Subcollection 7: /users/{userId}/savedPapers/{paperId}
+      match /savedPapers/{paperId} {
+        allow read, write: if (isOwner(userId) || isAdmin()) && isValidId(userId);
+      }
+
+      // Subcollection 8: /users/{userId}/paperAttempts/{attemptId}
+      match /paperAttempts/{attemptId} {
+        allow read, write: if (isOwner(userId) || isAdmin()) && isValidId(userId);
+      }
+
+      // Subcollection 9: /users/{userId}/answerEvaluations/{evalId}
+      match /answerEvaluations/{evalId} {
+        allow read, write: if (isOwner(userId) || isAdmin()) && isValidId(userId);
+      }
+    }
+
+    // Collection 2: /appActivities/{activityId}
+    match /appActivities/{activityId} {
+      allow get, list: if isSignedIn();
+      allow create: if isSignedIn() && isValidId(activityId);
+      allow update, delete: if isAdmin();
+    }
+  }
+}
